@@ -1,26 +1,55 @@
 @import "tailwindcss";
 
+/* Palette mirrors the Holder mobile app (src/constants/holder-theme.ts). */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg: #0b0f14;
+  --card: #161b22;
+  --elevated: #1b212a;
+  --primary: #10b981;
+  --secondary: #94a3b8;
+  --outline: #2a313d;
+  --blue: #0088ff;
+  --success: #34c759;
+  --warning: #f59e0b;
+  --danger: #ff6265;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-elevated: var(--elevated);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-outline: var(--outline);
+  --color-blue: var(--blue);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --font-sans: var(--font-lexend);
+  --font-brand: var(--font-kodchasan);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: #ffffff;
+  font-family: var(--font-lexend), system-ui, sans-serif;
+}
+
+/* Monetary figures: tabular so columns align, in the app's Lexend face. */
+.ledger-figure {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+
+/* Brand wordmark ("Holder"), emerald Kodchasan like the app. */
+.brand-wordmark {
+  font-family: var(--font-kodchasan), sans-serif;
 }
