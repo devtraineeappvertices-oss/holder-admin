@@ -28,11 +28,11 @@ export default function ReportsPage() {
         <table className="w-full border-collapse text-sm">
           <thead>
             <tr>
-              <Th>Reported user</Th>
-              <Th>Reported by</Th>
+              <Th>Who was reported</Th>
+              <Th>Who reported them</Th>
               <Th>Reason</Th>
               <Th>Status</Th>
-              <Th>Filed</Th>
+              <Th>Date filed</Th>
             </tr>
           </thead>
           <tbody>

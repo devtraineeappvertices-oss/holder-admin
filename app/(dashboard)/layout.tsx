@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useSyncExternalStore } from "react";
 import { clearSession, getStoredAdmin, getToken } from "@/lib/api";
+import { DollarLogo } from "@/components/DollarLogo";
 
 const noopSubscribe = () => () => {};
 
@@ -49,7 +50,7 @@ export default function DashboardLayout({
     <div className="flex min-h-screen bg-bg">
       <aside className="flex w-56 shrink-0 flex-col border-r border-outline bg-card text-white">
         <div className="flex items-center gap-1.5 px-5 py-5">
-          <span className="text-xl font-semibold text-primary">$</span>
+          <DollarLogo size={22} />
           <span className="brand-wordmark text-lg text-primary">Holder</span>
           <span className="ml-1 text-[11px] text-secondary">ops</span>
         </div>

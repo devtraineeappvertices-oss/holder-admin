@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { FormEvent, useState } from "react";
 import { ApiError, login } from "@/lib/api";
+import { DollarLogo } from "@/components/DollarLogo";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -32,7 +33,7 @@ export default function LoginPage() {
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
           <div className="mb-4 flex items-center justify-center gap-1.5">
-            <span className="text-2xl font-semibold text-primary">$</span>
+            <DollarLogo size={26} />
             <span className="brand-wordmark text-xl text-primary">Holder</span>
           </div>
           <h1 className="text-lg font-medium tracking-tight text-white">
